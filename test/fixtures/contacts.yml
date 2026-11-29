@@ -1,13 +1,11 @@
-# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
-
 one:
-  name: MyString
-  email: MyString
-  phone: MyString
-  company: MyString
+  name: Carlos Mendoza
+  email: carlos@example.com
+  phone: "88881234"
+  company: Empresa ABC
 
 two:
-  name: MyString
-  email: MyString
-  phone: MyString
-  company: MyString
+  name: Ana Torres
+  email: ana@example.com
+  phone: "77776666"
+  company: Empresa XYZ
